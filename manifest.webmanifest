@@ -1,0 +1,17 @@
+{
+  "name": "Kalıphane — kişiye özel dikiş kalıbı",
+  "short_name": "Kalıphane",
+  "description": "Ölçülerinize göre gerçek ölçekli (1:1) dikiş kalıbı çıkarın.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6efe1",
+  "theme_color": "#f6efe1",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
